@@ -128,5 +128,29 @@
       "androidtv": "Android TV",
       "other": "Other"
     }
+  },
+  "push": {
+    "title": "Browser Notifications",
+    "subtitle": "Receive automatic alerts for traffic usage and subscription expiry",
+    "enable": "Enable Notifications",
+    "disable": "Unsubscribe",
+    "test": "Send Test",
+    "activeBadge": "Active ({{count}} device)",
+    "inactiveBadge": "Inactive",
+    "unsupported": "Your browser or device does not support Web Push notifications (on iOS, add this page to Home Screen first).",
+    "permissionDenied": "Notification permission is blocked in your browser settings. Please allow notifications for this site.",
+    "subscribedSuccess": "Browser notifications enabled successfully.",
+    "unsubscribedSuccess": "Browser notifications disabled for this device.",
+    "prefsSaved": "Alert preferences saved.",
+    "testSent": "Test notification sent.",
+    "testRateLimited": "Too many test requests; please try again later.",
+    "actionFailed": "Failed to communicate with notification service.",
+    "alerts": {
+      "usage_80": "80% Traffic Used",
+      "usage_95": "95% Traffic Used",
+      "expiry_24h": "24h Before Expiry",
+      "limited": "Traffic Depleted",
+      "expired": "Subscription Expired"
+    }
   }
 }

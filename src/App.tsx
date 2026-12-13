@@ -10,6 +10,7 @@ import { TrafficChart } from '@/components/traffic-chart';
 import { ConnectionLinks } from '@/components/connection-links';
 import { ProminentSubscriptionLink } from '@/components/prominent-subscription-link';
 import { AppsList } from '@/components/AppsList';
+import { WebPushAlerts } from '@/components/web-push-alerts';
 import { formatRelativeExpiry, formatDate } from '@/lib/dateFormatter';
 import { RefreshCcw, Bell } from 'lucide-react';
 import { useDir } from '@/hooks/useDir';
@@ -543,6 +544,9 @@ function App() {
               </div>
             );
           })()}
+
+          {/* Web Push Alerts */}
+          <WebPushAlerts />
 
           {/* Separator */}
           <div className="my-8 sm:my-12">

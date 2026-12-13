@@ -80,3 +80,25 @@ export interface AppClient {
   download_links: Array<{ name: string; url: string; language: string }>;
 }
 
+export interface UserAlertPrefs {
+  usage_80: boolean;
+  usage_95: boolean;
+  expiry_24h: boolean;
+  limited: boolean;
+  expired: boolean;
+}
+
+export interface PushConfigResponse {
+  enabled: boolean;
+  public_key?: string;
+  sw_url?: string;
+  manifest_url?: string;
+}
+
+export interface UserPushStatus {
+  subscribed: boolean;
+  devices: number;
+  alerts: UserAlertPrefs;
+  lang: string;
+}
+

@@ -128,5 +128,29 @@
       "androidtv": "Android TV",
       "other": "其他"
     }
+  },
+  "push": {
+    "title": "浏览器通知",
+    "subtitle": "自动接收流量使用和订阅到期的提醒通知",
+    "enable": "开启通知",
+    "disable": "取消订阅",
+    "test": "发送测试",
+    "activeBadge": "已开启 ({{count}} 台设备)",
+    "inactiveBadge": "未开启",
+    "unsupported": "当前浏览器或设备不支持 Web Push 通知（iOS 请先添加到主屏幕）。",
+    "permissionDenied": "浏览器已禁止通知权限，请在网站设置中允许通知。",
+    "subscribedSuccess": "浏览器通知已成功开启。",
+    "unsubscribedSuccess": "已取消当前设备的通知订阅。",
+    "prefsSaved": "提醒设置已保存。",
+    "testSent": "测试通知已发送。",
+    "testRateLimited": "测试请求过于频繁，请稍后再试。",
+    "actionFailed": "与通知服务通信失败。",
+    "alerts": {
+      "usage_80": "已用 80% 流量",
+      "usage_95": "已用 95% 流量",
+      "expiry_24h": "到期前 24 小时",
+      "limited": "流量已耗尽",
+      "expired": "订阅已过期"
+    }
   }
 }
