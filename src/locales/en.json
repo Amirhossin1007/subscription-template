@@ -1,8 +1,4 @@
 {
-  "brand": {
-    "name": "PasarGuard",
-    "tagline": "Censorship Resistant"
-  },
   "dashboard": {
     "title": "User Dashboard",
     "loading": "Loading user data...",

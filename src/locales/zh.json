@@ -1,8 +1,4 @@
 {
-  "brand": {
-    "name": "PasarGuard",
-    "tagline": "抵抗审查"
-  },
   "dashboard": {
     "title": "用户仪表板",
     "loading": "正在加载用户数据...",
