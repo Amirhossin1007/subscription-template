@@ -31,7 +31,7 @@ export const ProminentSubscriptionLink = memo(({ hasChart }: ProminentSubscripti
   const subscriptionLinkData = useMemo<ParsedLink>(() => ({
     protocol: 'unknown',
     name: t('config.subscriptionLink'),
-    emoji: '📱',
+    emoji: '',
     raw: subscriptionUrl
   }), [subscriptionUrl, t]);
 
@@ -53,9 +53,6 @@ export const ProminentSubscriptionLink = memo(({ hasChart }: ProminentSubscripti
             <div className="page-badge px-2 py-0.5 rounded bg-primary text-primary-foreground shrink-0">
               SUB
             </div>
-            
-            {/* Emoji */}
-            <span className="text-sm">📱</span>
             
             {/* Name */}
             <div className="page-item-title flex-1 min-w-0 truncate">

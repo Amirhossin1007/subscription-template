@@ -40,10 +40,6 @@ function App() {
     let selectedPeriod = 'hour';
 
     switch (timeRange) {
-      case "1h":
-        start.setTime(now.getTime() - 1 * 60 * 60 * 1000);
-        selectedPeriod = 'minute';
-        break;
       case "12h":
         start.setTime(now.getTime() - 12 * 60 * 60 * 1000);
         selectedPeriod = 'hour';

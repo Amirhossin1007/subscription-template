@@ -128,9 +128,6 @@ export const ConnectionLinks = memo(({ links }: ConnectionLinksProps) => {
               SUB
             </div>
 
-            {/* Emoji */}
-            <span className="text-sm">📱</span>
-
             {/* Name */}
             <div className="page-item-title flex-1 min-w-0 truncate">
               {t('config.subscriptionLink')}
