@@ -35,16 +35,26 @@ export function useWebPush() {
   const { t, i18n } = useTranslation();
   const currentLang = normalizeLang(i18n.language);
 
-  const [loading, setLoading] = useState(true);
-  const [enabled, setEnabled] = useState(false);
-  const [supported, setSupported] = useState(false);
-  const [permission, setPermission] = useState<NotificationPermission>('default');
+  const initialPushConfig = typeof window !== 'undefined' ? window.__INITIAL_DATA__?.push_config : undefined;
+  const initialEnabled = Boolean(initialPushConfig?.enabled && initialPushConfig?.public_key);
+  const initialSupported =
+    typeof window !== 'undefined' &&
+    'Notification' in window &&
+    'serviceWorker' in navigator &&
+    'PushManager' in window;
+
+  const [loading, setLoading] = useState(!initialEnabled);
+  const [enabled, setEnabled] = useState(initialEnabled);
+  const [supported, setSupported] = useState(initialEnabled ? initialSupported : false);
+  const [permission, setPermission] = useState<NotificationPermission>(
+    initialEnabled && initialSupported ? Notification.permission : 'default'
+  );
   const [subscribed, setSubscribed] = useState(false);
   const [devices, setDevices] = useState(0);
   const [alerts, setAlerts] = useState<UserAlertPrefs>(DEFAULT_ALERTS);
   const [busyAction, setBusyAction] = useState<'subscribe' | 'unsubscribe' | 'test' | 'prefs' | null>(null);
 
-  const configRef = useRef<PushConfigResponse | null>(null);
+  const configRef = useRef<PushConfigResponse | null>(initialEnabled ? initialPushConfig ?? null : null);
   const endpointRef = useRef<string | null>(null);
   const lastSyncedLangRef = useRef<string>(currentLang);
 

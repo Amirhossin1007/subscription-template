@@ -98,7 +98,6 @@ export const ConnectionLinks = memo(({ links }: ConnectionLinksProps) => {
     <div className="space-y-3 animate-fadeIn">
       <div className="flex items-center justify-between">
         <h2 className="page-section-title flex items-center gap-2">
-          <span className="text-xl">🔗</span>
           {t('config.title')}
         </h2>
         <button

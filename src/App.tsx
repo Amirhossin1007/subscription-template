@@ -553,7 +553,6 @@ function App() {
             <div className="flex items-center gap-4 animate-fadeIn">
               <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="px-4 py-2 rounded-full bg-gradient-to-r from-primary/10 to-primary/5 text-sm font-medium text-primary border border-primary/20 hover:border-primary/30 transition-all duration-300 hover:scale-105">
-                <span className="text-sm mr-2 animate-bounce">📱</span>
                 {t('apps.title')}
               </div>
               <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>

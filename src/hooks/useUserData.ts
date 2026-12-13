@@ -35,8 +35,8 @@ export const useUserInfo = () => {
   // Once API data arrives, it should replace the initial snapshot.
   const data = apiData ?? initial?.user;
   
-  // Always use headers from API response (headers are only available from API, not from initial data)
-  const headers = apiHeaders;
+  // Use initial headers for instant first paint (announcement / support-url), then update from API
+  const headers = apiHeaders ?? initial?.headers;
 
   const handleRefresh = async () => {
     await mutate();
